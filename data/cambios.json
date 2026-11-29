@@ -1432,5 +1432,107 @@
     "nombre": "IGNACIO MATEO",
     "tipo": "aparece",
     "fecha": "2026-11-28T05:03:16.275Z"
+  },
+  {
+    "codigo": "030117226",
+    "nombre": "SOROCHUCO NORT",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "060028726",
+    "nombre": "EL UTCO",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "010661526",
+    "nombre": "LA ARENA 2026 VEINTE",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "030117026",
+    "nombre": "EL PURGATORIO",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "030117126",
+    "nombre": "SOL DEL INCA",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "010664226",
+    "nombre": "MI KORY",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "040064926",
+    "nombre": "COMPAÑIA MINERA CGM IV",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "040065026",
+    "nombre": "COMPAÑIA MINERA CGM III",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "010664026",
+    "nombre": "PROVEEDOR I",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "010661726",
+    "nombre": "EMMA 3",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "010664126",
+    "nombre": "ACAVILLE 26-2",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "010661626",
+    "nombre": "RAFAELA 1",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "010660326",
+    "nombre": "MINAS PATA",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "010661826",
+    "nombre": "ESTIQUE COPPER 1126",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "040064826",
+    "nombre": "ASTO HUARACA VII",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "080099526",
+    "nombre": "DIMITRI I",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
+  },
+  {
+    "codigo": "080099726",
+    "nombre": "MINERALES JHAYSOL",
+    "tipo": "aparece",
+    "fecha": "2026-11-29T04:01:23.546Z"
   }
 ]
