@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wvisor - Informe 20261130</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #0a1628; color: #e0e6f0; padding: 20px; }
+        .container { max-width: 1400px; margin: 0 auto; background: #0f1e3a; border-radius: 12px; box-shadow: 0 8px 40px rgba(0,0,0,0.5); overflow: hidden; border: 1px solid #1e3a5f; }
+        .header { background: linear-gradient(135deg, #1e3a8a, #1e40af); padding: 25px 30px; }
+        .header-top { display: flex; align-items: center; gap: 15px; margin-bottom: 10px; }
+        .logo-w { width: 45px; height: 45px; background: linear-gradient(135deg, #3b82f6, #1e40af); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; color: #fff; font-family: Georgia, serif; }
+        .header h1 { font-size: 22px; font-weight: 600; color: #fff; }
+        .subtitle { font-size: 13px; color: #93c5fd; margin-bottom: 15px; }
+        .stats { display: flex; gap: 12px; flex-wrap: wrap; }
+        .stat-item { background: rgba(255,255,255,0.12); padding: 10px 18px; border-radius: 8px; font-size: 12px; color: #bfdbfe; }
+        .stat-item strong { font-size: 20px; display: block; color: #fff; }
+        .stat-item.danger { background: rgba(220, 38, 38, 0.3); }
+        .stat-item.danger strong { color: #fca5a5; }
+        .stat-item.success { background: rgba(59, 130, 246, 0.3); }
+        .stat-item.success strong { color: #93c5fd; }
+        .main-content { display: flex; flex-wrap: wrap; }
+        .map-column { flex: 2; min-width: 500px; padding: 20px; background: #0a1628; }
+        #map { border-radius: 8px; height: 550px; width: 100%; border: 1px solid #1e3a5f; }
+        .info-column { flex: 1; min-width: 320px; padding: 20px; background: #0f1e3a; border-left: 1px solid #1e3a5f; max-height: 600px; overflow-y: auto; }
+        .info-column h2 { font-size: 16px; margin-bottom: 15px; color: #93c5fd; padding-bottom: 8px; border-bottom: 1px solid #1e3a5f; }
+        .item-concesion { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; font-size: 12px; border-bottom: 1px solid #1e3a5f; }
+        .estado-badge { font-size: 10px; padding: 3px 8px; border-radius: 10px; color: white; font-weight: 600; }
+        .estado-badge.desaparecio { background: #dc2626; }
+        .estado-badge.aparecio { background: #2563eb; }
+        .tabla-container { padding: 20px 30px 30px; border-top: 1px solid #1e3a5f; }
+        .tabla-container h2 { font-size: 16px; margin-bottom: 15px; color: #93c5fd; }
+        .tabla-concesiones { width: 100%; border-collapse: collapse; font-size: 13px; }
+        .tabla-concesiones thead th { background: #152b4a; padding: 12px 15px; text-align: left; color: #93c5fd; border-bottom: 2px solid #1e3a5f; }
+        .tabla-concesiones tbody td { padding: 10px 15px; border-bottom: 1px solid #1e3a5f; color: #cbd5e1; }
+        .footer { background: #0a1628; padding: 15px 30px; text-align: center; font-size: 11px; color: #475569; border-top: 1px solid #1e3a5f; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo-w">W</div>
+                <h1>Wvisor - Informe de Área</h1>
+            </div>
+            <div class="subtitle">Generado el 30/11/2026</div>
+            <div class="stats">
+                <div class="stat-item danger"><strong>0</strong>Desaparecieron</div>
+                <div class="stat-item success"><strong>17</strong>Aparecieron</div>
+                <div class="stat-item"><strong>17</strong>Total</div>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="map-column">
+                <div id="map"></div>
+            </div>
+            <div class="info-column">
+                <h2>📋 Concesiones</h2>
+                
+                
+                    <div class="item-concesion">
+                        <span>SOROCHUCO NORT</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>EL UTCO</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>LA ARENA 2026 VEINTE</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>EL PURGATORIO</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>SOL DEL INCA</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>MI KORY</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>COMPAÑIA MINERA CGM IV</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>COMPAÑIA MINERA CGM III</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>PROVEEDOR I</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>EMMA 3</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>ACAVILLE 26-2</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>RAFAELA 1</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>MINAS PATA</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>ESTIQUE COPPER 1126</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>ASTO HUARACA VII</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>DIMITRI I</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>MINERALES JHAYSOL</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+            </div>
+        </div>
+        
+        <div class="tabla-container">
+            <h2>📋 Detalle Completo</h2>
+            <table class="tabla-concesiones">
+                <thead>
+                    <tr><th>Código</th><th>Concesión</th><th>Titular</th><th>Estado</th></tr>
+                </thead>
+                <tbody>
+                    
+                    
+                        <tr>
+                            <td>030117226</td>
+                            <td>SOROCHUCO NORT</td>
+                            <td>MARIO PAUCAR CCENCHO</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>060028726</td>
+                            <td>EL UTCO</td>
+                            <td>EDUARDO ULISES DIAZ TORRES Y OTROS</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010661526</td>
+                            <td>LA ARENA 2026 VEINTE</td>
+                            <td>LA ARENA S.A.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>030117026</td>
+                            <td>EL PURGATORIO</td>
+                            <td>CONSORCIO MONO DORADO E.I.R.L.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>030117126</td>
+                            <td>SOL DEL INCA</td>
+                            <td>CONSORCIO MONO DORADO E.I.R.L.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010664226</td>
+                            <td>MI KORY</td>
+                            <td>JHOYCY LINA HUACCHARAQUE MIRANDA</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>040064926</td>
+                            <td>COMPAÑIA MINERA CGM IV</td>
+                            <td>CORPORACION LINEA AMARILLA S.A.C</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>040065026</td>
+                            <td>COMPAÑIA MINERA CGM III</td>
+                            <td>CORPORACION LINEA AMARILLA S.A.C</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010664026</td>
+                            <td>PROVEEDOR I</td>
+                            <td>SAUL ELIAS QUISPE MATUTE Y OTROS</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010661726</td>
+                            <td>EMMA 3</td>
+                            <td>COMERCIO DE MINERALES Y SERVICIOS EMMIFRANI S.A.C.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010664126</td>
+                            <td>ACAVILLE 26-2</td>
+                            <td>EXPLORACIONES HORIZONTE GOLD S.A.C.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010661626</td>
+                            <td>RAFAELA 1</td>
+                            <td>PLANTA CONCENTRADORA MARIA CONDEZO</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010660326</td>
+                            <td>MINAS PATA</td>
+                            <td>EDWIN DIAZ CUADROS Y OTROS</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010661826</td>
+                            <td>ESTIQUE COPPER 1126</td>
+                            <td>LUIS RENATO PORTOCARRERO SALAS</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>040064826</td>
+                            <td>ASTO HUARACA VII</td>
+                            <td>PROCANING S.R.L.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>080099526</td>
+                            <td>DIMITRI I</td>
+                            <td>EBERT GONZALES QUISPE Y OTROS</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>080099726</td>
+                            <td>MINERALES JHAYSOL</td>
+                            <td>LIYSMAN QUISPE CURRO</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="footer">Wvisor · Datos INGEMMET · 30/11/2026</div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.8.0/proj4.js"></script>
+    <script>
+        const areaData = {"sw":{"lat":-18,"lng":-82},"ne":{"lat":-2,"lng":-68},"bounds":"-82,-18,-68,-2","fecha":"2026-07-15T21:30:00.000Z"};
+        const desaparecidosFeatures = [];
+        const aparecidosFeatures = [{"type":"Feature","properties":{"CODIGOU":"030117226","FEC_DENU":"2026-11-27","CONCESION":"SOROCHUCO NORT","TIT_CONCES":"MARIO PAUCAR CCENCHO","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"14-G","ZONA":"17","SUSTANCIA":"M","DEPA":"CAJAMARCA","PROVI":"CELENDIN","DISTRI":"HUASMIN","HASDATUM":300},"geometry":{"type":"Polygon","coordinates":[[[808000,9241000],[808000,9240000],[805000,9240000],[805000,9241000],[808000,9241000]]]}},{"type":"Feature","properties":{"CODIGOU":"060028726","FEC_DENU":"2026-11-27","CONCESION":"EL UTCO","TIT_CONCES":"EDUARDO ULISES DIAZ TORRES Y OTROS","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"14-G","ZONA":"17","SUSTANCIA":"M","DEPA":"CAJAMARCA","PROVI":"CELENDIN","DISTRI":"UTCO","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[827000,9241000],[827000,9240000],[826000,9240000],[826000,9241000],[827000,9241000]]]}},{"type":"Feature","properties":{"CODIGOU":"010661526","FEC_DENU":"2026-11-27","CONCESION":"LA ARENA 2026 VEINTE","TIT_CONCES":"LA ARENA S.A.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"16-G","ZONA":"17","SUSTANCIA":"M","DEPA":"LA LIBERTAD","PROVI":"SANCHEZ CARRION","DISTRI":"SANAGORAN","HASDATUM":900},"geometry":{"type":"Polygon","coordinates":[[[810000,9138000],[814000,9138000],[814000,9135000],[812000,9135000],[812000,9136000],[811000,9136000],[811000,9137000],[810000,9137000],[810000,9138000]]]}},{"type":"Feature","properties":{"CODIGOU":"030117026","FEC_DENU":"2026-11-27","CONCESION":"EL PURGATORIO","TIT_CONCES":"CONSORCIO MONO DORADO E.I.R.L.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"14-F","ZONA":"17","SUSTANCIA":"M","DEPA":"CAJAMARCA","PROVI":"HUALGAYOC","DISTRI":"HUALGAYOC","HASDATUM":800},"geometry":{"type":"Polygon","coordinates":[[[767000,9262000],[767000,9260000],[766000,9260000],[766000,9259000],[764000,9259000],[764000,9260000],[763000,9260000],[763000,9261000],[765000,9261000],[765000,9262000],[767000,9262000]]]}},{"type":"Feature","properties":{"CODIGOU":"030117126","FEC_DENU":"2026-11-27","CONCESION":"SOL DEL INCA","TIT_CONCES":"CONSORCIO MONO DORADO E.I.R.L.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"16-G","ZONA":"17","SUSTANCIA":"M","DEPA":"LA LIBERTAD","PROVI":"SANCHEZ CARRION","DISTRI":"SANAGORAN","HASDATUM":800},"geometry":{"type":"Polygon","coordinates":[[[819000,9147000],[819000,9145000],[815000,9145000],[815000,9143000],[814000,9143000],[814000,9146000],[818000,9146000],[818000,9147000],[819000,9147000]]]}},{"type":"Feature","properties":{"CODIGOU":"010664226","FEC_DENU":"2026-11-27","CONCESION":"MI KORY","TIT_CONCES":"JHOYCY LINA HUACCHARAQUE MIRANDA","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"29-P","ZONA":"18","SUSTANCIA":"M","DEPA":"APURIMAC","PROVI":"AYMARAES","DISTRI":"CHALHUANCA","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[691000,8418000],[691000,8417000],[690000,8417000],[690000,8418000],[691000,8418000]]]}},{"type":"Feature","properties":{"CODIGOU":"040064926","FEC_DENU":"2026-11-27","CONCESION":"COMPAÑIA MINERA CGM IV","TIT_CONCES":"CORPORACION LINEA AMARILLA S.A.C","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"26-Q","ZONA":"18","SUSTANCIA":"M","DEPA":"CUSCO","PROVI":"LA CONVENCION","DISTRI":"SANTA ANA","HASDATUM":200},"geometry":{"type":"Polygon","coordinates":[[[752000,8584000],[752000,8582000],[751000,8582000],[751000,8584000],[752000,8584000]]]}},{"type":"Feature","properties":{"CODIGOU":"040065026","FEC_DENU":"2026-11-27","CONCESION":"COMPAÑIA MINERA CGM III","TIT_CONCES":"CORPORACION LINEA AMARILLA S.A.C","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"26-Q","ZONA":"18","SUSTANCIA":"N","DEPA":"CUSCO","PROVI":"LA CONVENCION","DISTRI":"MARANURA / SANTA ANA","HASDATUM":200},"geometry":{"type":"Polygon","coordinates":[[[754000,8571000],[754000,8569000],[753000,8569000],[753000,8571000],[754000,8571000]]]}},{"type":"Feature","properties":{"CODIGOU":"010664026","FEC_DENU":"2026-11-27","CONCESION":"PROVEEDOR I","TIT_CONCES":"SAUL ELIAS QUISPE MATUTE Y OTROS","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"27-P","ZONA":"18","SUSTANCIA":"M","DEPA":"AYACUCHO","PROVI":"LA MAR","DISTRI":"ORONCCOY","HASDATUM":300},"geometry":{"type":"Polygon","coordinates":[[[678000,8529000],[678000,8527000],[677000,8527000],[677000,8528000],[676000,8528000],[676000,8529000],[678000,8529000]]]}},{"type":"Feature","properties":{"CODIGOU":"010661726","FEC_DENU":"2026-11-27","CONCESION":"EMMA 3","TIT_CONCES":"COMERCIO DE MINERALES Y SERVICIOS EMMIFRANI S.A.C.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"26-1","ZONA":"18","SUSTANCIA":"M","DEPA":"AYACUCHO","PROVI":"HUANTA","DISTRI":"CHACA","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[592000,8581000],[592000,8580000],[591000,8580000],[591000,8581000],[592000,8581000]]]}},{"type":"Feature","properties":{"CODIGOU":"010664126","FEC_DENU":"2026-11-27","CONCESION":"ACAVILLE 26-2","TIT_CONCES":"EXPLORACIONES HORIZONTE GOLD S.A.C.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"31-1","ZONA":"18","SUSTANCIA":"N","DEPA":"AYACUCHO","PROVI":"LUCANAS","DISTRI":"SANCOS","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[578000,8296000],[578000,8295000],[577000,8295000],[577000,8296000],[578000,8296000]]]}},{"type":"Feature","properties":{"CODIGOU":"010661626","FEC_DENU":"2026-11-27","CONCESION":"RAFAELA 1","TIT_CONCES":"PLANTA CONCENTRADORA MARIA CONDEZO","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"26-1","ZONA":"18","SUSTANCIA":"M","DEPA":"AYACUCHO","PROVI":"HUANTA","DISTRI":"CHACA / HUANTA","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[591000,8581000],[591000,8580000],[590000,8580000],[590000,8581000],[591000,8581000]]]}},{"type":"Feature","properties":{"CODIGOU":"010660326","FEC_DENU":"2026-11-27","CONCESION":"MINAS PATA","TIT_CONCES":"EDWIN DIAZ CUADROS Y OTROS","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"27-P","ZONA":"18","SUSTANCIA":"M","DEPA":"AYACUCHO","PROVI":"LA MAR","DISTRI":"ORONCCOY","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[673000,8521000],[673000,8520000],[672000,8520000],[672000,8521000],[673000,8521000]]]}},{"type":"Feature","properties":{"CODIGOU":"010661826","FEC_DENU":"2026-11-27","CONCESION":"ESTIQUE COPPER 1126","TIT_CONCES":"LUIS RENATO PORTOCARRERO SALAS","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"36-X","ZONA":"19","SUSTANCIA":"M","DEPA":"TACNA","PROVI":"TACNA / TARATA","DISTRI":"PACHIA / ESTIQUE","HASDATUM":200},"geometry":{"type":"Polygon","coordinates":[[[395000,8052000],[395000,8051000],[393000,8051000],[393000,8052000],[395000,8052000]]]}},{"type":"Feature","properties":{"CODIGOU":"040064826","FEC_DENU":"2026-11-27","CONCESION":"ASTO HUARACA VII","TIT_CONCES":"PROCANING S.R.L.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"29-Y","ZONA":"19","SUSTANCIA":"M","DEPA":"PUNO","PROVI":"SANDIA","DISTRI":"SANDIA","HASDATUM":600},"geometry":{"type":"Polygon","coordinates":[[[454000,8432000],[454000,8431000],[456000,8431000],[456000,8429000],[454000,8429000],[454000,8430000],[453000,8430000],[453000,8432000],[454000,8432000]]]}},{"type":"Feature","properties":{"CODIGOU":"080099526","FEC_DENU":"2026-11-27","CONCESION":"DIMITRI I","TIT_CONCES":"EBERT GONZALES QUISPE Y OTROS","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"30-X","ZONA":"19","SUSTANCIA":"M","DEPA":"PUNO","PROVI":"SAN ANTONIO DE PUTINA","DISTRI":"ANANEA","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[434000,8378000],[434000,8377000],[433000,8377000],[433000,8378000],[434000,8378000]]]}},{"type":"Feature","properties":{"CODIGOU":"080099726","FEC_DENU":"2026-11-27","CONCESION":"MINERALES JHAYSOL","TIT_CONCES":"LIYSMAN QUISPE CURRO","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"28-X","ZONA":"19","SUSTANCIA":"M","DEPA":"PUNO","PROVI":"CARABAYA","DISTRI":"COASA","HASDATUM":200},"geometry":{"type":"Polygon","coordinates":[[[404000,8462000],[404000,8461000],[402000,8461000],[402000,8462000],[404000,8462000]]]}}];
+        
+        const map = L.map('map').setView([
+            (areaData.sw.lat + areaData.ne.lat) / 2,
+            (areaData.sw.lng + areaData.ne.lng) / 2
+        ], 10);
+        
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png').addTo(map);
+        
+        L.rectangle([
+            [areaData.sw.lat, areaData.sw.lng],
+            [areaData.ne.lat, areaData.ne.lng]
+        ], { color: '#ff44ff', weight: 3, opacity: 0.8, fillOpacity: 0.1 }).addTo(map);
+        
+        L.geoJSON({ type: 'FeatureCollection', features: desaparecidosFeatures }, {
+            style: { color: '#ff4444', weight: 2, opacity: 0.9, fillOpacity: 0.4 },
+            onEachFeature: (f, l) => l.bindPopup('<b>' + (f.properties.CONCESION || 'N/A') + '</b><br>🔴 Desapareció')
+        }).addTo(map);
+        
+        L.geoJSON({ type: 'FeatureCollection', features: aparecidosFeatures }, {
+            style: { color: '#4444ff', weight: 2, opacity: 0.9, fillOpacity: 0.4 },
+            onEachFeature: (f, l) => l.bindPopup('<b>' + (f.properties.CONCESION || 'N/A') + '</b><br>🔵 Apareció')
+        }).addTo(map);
+    </script>
+</body>
+</html>
