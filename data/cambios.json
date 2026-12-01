@@ -100,5 +100,59 @@
     "nombre": "MINERALES JHAYSOL",
     "tipo": "aparece",
     "fecha": "2026-11-30T04:01:36.542Z"
+  },
+  {
+    "codigo": "030117626",
+    "nombre": "CONSTRUCTORA CIEZA TEJADA EIRL",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "100010726",
+    "nombre": "QUIRUGOLD",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "630007226",
+    "nombre": "PAPO 12",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "010664626",
+    "nombre": "SARAICA I",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "010664426",
+    "nombre": "GRUPO HUACAN",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "070052526",
+    "nombre": "CUNGUITA II",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "590007526",
+    "nombre": "AURUM IMPERIAL",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "010664526",
+    "nombre": "QUYLLURPATA",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "070052826",
+    "nombre": "EL PAISITA",
+    "tipo": "aparece",
+    "fecha": "2026-12-01T12:25:35.217Z"
   }
 ]
