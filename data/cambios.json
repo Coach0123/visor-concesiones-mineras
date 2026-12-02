@@ -154,5 +154,149 @@
     "nombre": "EL PAISITA",
     "tipo": "aparece",
     "fecha": "2026-12-01T12:25:35.217Z"
+  },
+  {
+    "codigo": "010664826",
+    "nombre": "EL SOL DE SIMBAL",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010300120A",
+    "nombre": "SAN FRANCISCO 1A",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010300120B",
+    "nombre": "SANTA MARIA 1A",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010665026",
+    "nombre": "LOBITOS Nº001",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010665126",
+    "nombre": "LOBITOS Nº002",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "030117726",
+    "nombre": "EL DIA DE MI SUERTE 8",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "030117826",
+    "nombre": "CONSORCIO MINERO MARZA & ASOCIADOS III",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "030117926",
+    "nombre": "ISLA MARZA & JJRM & MPC PERU",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "080099826",
+    "nombre": "PALMER 1AC",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010664926",
+    "nombre": "NICOLAS I",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "050143826",
+    "nombre": "MINA MELINA 2 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010665226",
+    "nombre": "JUBILEE 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010665326",
+    "nombre": "ARCILLA ANDINA 2",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "530024326",
+    "nombre": "MILAGROS",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010665526",
+    "nombre": "PUCACCASA 9",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "020026526",
+    "nombre": "CORPORACION XANCAL 02",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010665826",
+    "nombre": "MARIA INES 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010665926",
+    "nombre": "LEPANTO 1571",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "010666026",
+    "nombre": "IJIME 5",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "050143926",
+    "nombre": "GUERREROS 26",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "710015026",
+    "nombre": "ARCE MINING",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "070052926",
+    "nombre": "BRET",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "080099926",
+    "nombre": "CAMI & LEA 02",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "080100026",
+    "nombre": "ROSITA AMOROSITA I",
+    "tipo": "aparece",
+    "fecha": "2026-12-02T18:40:14.097Z"
   }
 ]
