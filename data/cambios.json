@@ -298,5 +298,77 @@
     "nombre": "ROSITA AMOROSITA I",
     "tipo": "aparece",
     "fecha": "2026-12-02T18:40:14.097Z"
+  },
+  {
+    "codigo": "030118126",
+    "nombre": "MINERALES ANDINOS",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "060029326",
+    "nombre": "CARLOS MAGNO",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "060028926",
+    "nombre": "PROYECTO MARIA JOSE I",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "030052025P1",
+    "nombre": "N/A",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "050144226",
+    "nombre": "GEMMA ESPERALDA",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "600008726",
+    "nombre": "TERE DOS",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "020026726",
+    "nombre": "VICTORIA SELVA CENTRAL",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "610013426",
+    "nombre": "MAJU I",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "020026626",
+    "nombre": "TORO GRIS",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "550009426",
+    "nombre": "MOROQUITO I",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "610013526",
+    "nombre": "LA BENDICION I",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "070053126",
+    "nombre": "NADIA II",
+    "tipo": "aparece",
+    "fecha": "2026-12-03T22:22:15.406Z"
   }
 ]
