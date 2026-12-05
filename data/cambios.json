@@ -370,5 +370,131 @@
     "nombre": "NADIA II",
     "tipo": "aparece",
     "fecha": "2026-12-03T22:22:15.406Z"
+  },
+  {
+    "codigo": "050037426",
+    "nombre": "GRAN PACHACUTEC I",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "030054826",
+    "nombre": "CHOLITA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "010236526",
+    "nombre": "CALIZA Y SAL",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "010384425",
+    "nombre": "MINAS DE PALPA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "010208826",
+    "nombre": "SANTA MARTA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "050069526",
+    "nombre": "LOS VENCEDORES I",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "070007826",
+    "nombre": "PLAYA NOAH",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "080016625",
+    "nombre": "PERLAS DEL VALLE 2025",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "070016126",
+    "nombre": "MELANI",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "070039325",
+    "nombre": "FLACO I",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "080062726",
+    "nombre": "WAPATUR",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "070020726",
+    "nombre": "JUAN WILLI",
+    "tipo": "desaparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "560002926",
+    "nombre": "LOS 70 DIABLOS",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "030053125P1",
+    "nombre": "N/A",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "610013626",
+    "nombre": "AUQUI XLVI",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "010666726",
+    "nombre": "LOPEZ 001",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "010666826",
+    "nombre": "HERMES1",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "010666426",
+    "nombre": "APU- LLAMAYUQ",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "010666526",
+    "nombre": "CHUNTAY I",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "010666626",
+    "nombre": "LANTINTON 01",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "080100226",
+    "nombre": "JC GOLD III",
+    "tipo": "aparece",
+    "fecha": "2026-12-05T04:48:15.958Z"
   }
 ]
