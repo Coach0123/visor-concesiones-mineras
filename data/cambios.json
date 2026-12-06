@@ -496,5 +496,95 @@
     "nombre": "JC GOLD III",
     "tipo": "aparece",
     "fecha": "2026-12-05T04:48:15.958Z"
+  },
+  {
+    "codigo": "050029926",
+    "nombre": "PODEROSA XX",
+    "tipo": "desaparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "010445626",
+    "nombre": "NAOMI 11",
+    "tipo": "desaparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "010131626",
+    "nombre": "DANNA  ISABELA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "060029526",
+    "nombre": "EL RANCHO",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "060029626",
+    "nombre": "LA MONTAÑA",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "060029726",
+    "nombre": "EL REMANSO",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "060029826",
+    "nombre": "MI DORITA",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "060029426",
+    "nombre": "LA PRADERA",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "010667426",
+    "nombre": "CCALIDADPROYECTOS",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "010667026",
+    "nombre": "EVA 01",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "010667126",
+    "nombre": "EVA 02",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "020026826",
+    "nombre": "CANTERA CRISTO REDENTOR",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "010668026",
+    "nombre": "SISACHA I",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "070053226",
+    "nombre": "PLAYA NOAH",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "080100426",
+    "nombre": "RED MINERA JB",
+    "tipo": "aparece",
+    "fecha": "2026-12-06T04:21:56.672Z"
   }
 ]
