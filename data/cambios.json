@@ -586,5 +586,29 @@
     "nombre": "RED MINERA JB",
     "tipo": "aparece",
     "fecha": "2026-12-06T04:21:56.672Z"
+  },
+  {
+    "codigo": "010668526",
+    "nombre": "LA COLORADA DEL NORTE",
+    "tipo": "aparece",
+    "fecha": "2026-12-08T08:43:08.032Z"
+  },
+  {
+    "codigo": "010668626",
+    "nombre": "LA NONA",
+    "tipo": "aparece",
+    "fecha": "2026-12-08T08:43:08.032Z"
+  },
+  {
+    "codigo": "010668426",
+    "nombre": "XTRACTO-PTO-3",
+    "tipo": "aparece",
+    "fecha": "2026-12-08T08:43:08.032Z"
+  },
+  {
+    "codigo": "010668726",
+    "nombre": "YOYITO",
+    "tipo": "aparece",
+    "fecha": "2026-12-08T08:43:08.032Z"
   }
 ]
