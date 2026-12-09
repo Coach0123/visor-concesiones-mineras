@@ -610,5 +610,77 @@
     "nombre": "YOYITO",
     "tipo": "aparece",
     "fecha": "2026-12-08T08:43:08.032Z"
+  },
+  {
+    "codigo": "040013425",
+    "nombre": "VALERIA RC 30",
+    "tipo": "desaparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "100010826",
+    "nombre": "CORDILLERA NORTE 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "520000226L",
+    "nombre": "SANTA MARIA AUXILIADORA",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "610013726",
+    "nombre": "LASUERTE CMH",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "040065526",
+    "nombre": "RUMIMOQO",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "600009226",
+    "nombre": "JHONTINO 100",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "040065326",
+    "nombre": "MONTE BRAVO I",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "050144626",
+    "nombre": "SAN PEDRO DE ATICO VI",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "050144726",
+    "nombre": "SAN PEDRO DE ATICO V",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "050144826",
+    "nombre": "SAN PEDRO DE ATICO VII",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "050144926",
+    "nombre": "SAN PEDRO DE ATICO VIII",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
+  },
+  {
+    "codigo": "010668926",
+    "nombre": "GREMORA KISHUARA III",
+    "tipo": "aparece",
+    "fecha": "2026-12-09T08:03:16.949Z"
   }
 ]
