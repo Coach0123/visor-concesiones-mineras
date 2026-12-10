@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wvisor - Informe 20261210</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #0a1628; color: #e0e6f0; padding: 20px; }
+        .container { max-width: 1400px; margin: 0 auto; background: #0f1e3a; border-radius: 12px; box-shadow: 0 8px 40px rgba(0,0,0,0.5); overflow: hidden; border: 1px solid #1e3a5f; }
+        .header { background: linear-gradient(135deg, #1e3a8a, #1e40af); padding: 25px 30px; }
+        .header-top { display: flex; align-items: center; gap: 15px; margin-bottom: 10px; }
+        .logo-w { width: 45px; height: 45px; background: linear-gradient(135deg, #3b82f6, #1e40af); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; color: #fff; font-family: Georgia, serif; }
+        .header h1 { font-size: 22px; font-weight: 600; color: #fff; }
+        .subtitle { font-size: 13px; color: #93c5fd; margin-bottom: 15px; }
+        .stats { display: flex; gap: 12px; flex-wrap: wrap; }
+        .stat-item { background: rgba(255,255,255,0.12); padding: 10px 18px; border-radius: 8px; font-size: 12px; color: #bfdbfe; }
+        .stat-item strong { font-size: 20px; display: block; color: #fff; }
+        .stat-item.danger { background: rgba(220, 38, 38, 0.3); }
+        .stat-item.danger strong { color: #fca5a5; }
+        .stat-item.success { background: rgba(59, 130, 246, 0.3); }
+        .stat-item.success strong { color: #93c5fd; }
+        .main-content { display: flex; flex-wrap: wrap; }
+        .map-column { flex: 2; min-width: 500px; padding: 20px; background: #0a1628; }
+        #map { border-radius: 8px; height: 550px; width: 100%; border: 1px solid #1e3a5f; }
+        .info-column { flex: 1; min-width: 320px; padding: 20px; background: #0f1e3a; border-left: 1px solid #1e3a5f; max-height: 600px; overflow-y: auto; }
+        .info-column h2 { font-size: 16px; margin-bottom: 15px; color: #93c5fd; padding-bottom: 8px; border-bottom: 1px solid #1e3a5f; }
+        .item-concesion { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; font-size: 12px; border-bottom: 1px solid #1e3a5f; }
+        .estado-badge { font-size: 10px; padding: 3px 8px; border-radius: 10px; color: white; font-weight: 600; }
+        .estado-badge.desaparecio { background: #dc2626; }
+        .estado-badge.aparecio { background: #2563eb; }
+        .tabla-container { padding: 20px 30px 30px; border-top: 1px solid #1e3a5f; }
+        .tabla-container h2 { font-size: 16px; margin-bottom: 15px; color: #93c5fd; }
+        .tabla-concesiones { width: 100%; border-collapse: collapse; font-size: 13px; }
+        .tabla-concesiones thead th { background: #152b4a; padding: 12px 15px; text-align: left; color: #93c5fd; border-bottom: 2px solid #1e3a5f; }
+        .tabla-concesiones tbody td { padding: 10px 15px; border-bottom: 1px solid #1e3a5f; color: #cbd5e1; }
+        .footer { background: #0a1628; padding: 15px 30px; text-align: center; font-size: 11px; color: #475569; border-top: 1px solid #1e3a5f; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo-w">W</div>
+                <h1>Wvisor - Informe de Área</h1>
+            </div>
+            <div class="subtitle">Generado el 10/12/2026</div>
+            <div class="stats">
+                <div class="stat-item danger"><strong>1</strong>Desaparecieron</div>
+                <div class="stat-item success"><strong>11</strong>Aparecieron</div>
+                <div class="stat-item"><strong>12</strong>Total</div>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="map-column">
+                <div id="map"></div>
+            </div>
+            <div class="info-column">
+                <h2>📋 Concesiones</h2>
+                
+                    <div class="item-concesion">
+                        <span>VALERIA RC 30</span>
+                        <span class="estado-badge desaparecio">DESAPARECIÓ</span>
+                    </div>
+                
+                
+                    <div class="item-concesion">
+                        <span>CORDILLERA NORTE 2026</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>SANTA MARIA AUXILIADORA</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>LASUERTE CMH</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>RUMIMOQO</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>JHONTINO 100</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>MONTE BRAVO I</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>SAN PEDRO DE ATICO VI</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>SAN PEDRO DE ATICO V</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>SAN PEDRO DE ATICO VII</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>SAN PEDRO DE ATICO VIII</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+                    <div class="item-concesion">
+                        <span>GREMORA KISHUARA III</span>
+                        <span class="estado-badge aparecio">APARECIÓ</span>
+                    </div>
+                
+            </div>
+        </div>
+        
+        <div class="tabla-container">
+            <h2>📋 Detalle Completo</h2>
+            <table class="tabla-concesiones">
+                <thead>
+                    <tr><th>Código</th><th>Concesión</th><th>Titular</th><th>Estado</th></tr>
+                </thead>
+                <tbody>
+                    
+                        <tr>
+                            <td>040013425</td>
+                            <td>VALERIA RC 30</td>
+                            <td>AMBROSIO CASTRO LUJAN</td>
+                            <td><span class="estado-badge desaparecio">DESAPARECIÓ</span></td>
+                        </tr>
+                    
+                    
+                        <tr>
+                            <td>100010826</td>
+                            <td>CORDILLERA NORTE 2026</td>
+                            <td>CHRISTIAN MANUEL MEZA GUERRERO</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>520000226L</td>
+                            <td>SANTA MARIA AUXILIADORA</td>
+                            <td>IVAN EMILIO VIVAS GONZALES</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>610013726</td>
+                            <td>LASUERTE CMH</td>
+                            <td>ANTONIO EFRAIN HUAMANI ANDIA</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>040065526</td>
+                            <td>RUMIMOQO</td>
+                            <td>BLAS GUZMAN HUANACO</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>600009226</td>
+                            <td>JHONTINO 100</td>
+                            <td>ELIDES SOFONIAS ARRIETA GONZALES</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>040065326</td>
+                            <td>MONTE BRAVO I</td>
+                            <td>WILBERT URIEL PEÑA MONTESINOS Y OTROS</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>050144626</td>
+                            <td>SAN PEDRO DE ATICO VI</td>
+                            <td>ATICO MEDALLA MILAGROSA MINING S.A.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>050144726</td>
+                            <td>SAN PEDRO DE ATICO V</td>
+                            <td>ATICO MEDALLA MILAGROSA MINING S.A.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>050144826</td>
+                            <td>SAN PEDRO DE ATICO VII</td>
+                            <td>ATICO MEDALLA MILAGROSA MINING S.A.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>050144926</td>
+                            <td>SAN PEDRO DE ATICO VIII</td>
+                            <td>ATICO MEDALLA MILAGROSA MINING S.A.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                        <tr>
+                            <td>010668926</td>
+                            <td>GREMORA KISHUARA III</td>
+                            <td>GREMORA S. A. C.</td>
+                            <td><span class="estado-badge aparecio">APARECIÓ</span></td>
+                        </tr>
+                    
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="footer">Wvisor · Datos INGEMMET · 10/12/2026</div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.8.0/proj4.js"></script>
+    <script>
+        const areaData = {"sw":{"lat":-18,"lng":-82},"ne":{"lat":-2,"lng":-68},"bounds":"-82,-18,-68,-2","fecha":"2026-07-15T21:30:00.000Z"};
+        const desaparecidosFeatures = [{"type":"Feature","properties":{"CODIGOU":"040013425","FEC_DENU":"2025-05-05","CONCESION":"VALERIA RC 30","TIT_CONCES":"AMBROSIO CASTRO LUJAN","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"29-P","ZONA":"18","SUSTANCIA":"M","DEPA":"APURIMAC","PROVI":"AYMARAES","DISTRI":"CARAYBAMBA / CHALHUANCA","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[706000,8414000],[706000,8413000],[705000,8413000],[705000,8414000],[706000,8414000]]]}}];
+        const aparecidosFeatures = [{"type":"Feature","properties":{"CODIGOU":"100010826","FEC_DENU":"2026-12-07","CONCESION":"CORDILLERA NORTE 2026","TIT_CONCES":"CHRISTIAN MANUEL MEZA GUERRERO","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"10-C","ZONA":"17","SUSTANCIA":"M","DEPA":"PIURA","PROVI":"SULLANA","DISTRI":"LANCONES / SULLANA","HASDATUM":200},"geometry":{"type":"Polygon","coordinates":[[[559000,9478000],[559000,9477000],[557000,9477000],[557000,9478000],[559000,9478000]]]}},{"type":"Feature","properties":{"CODIGOU":"520000226L","FEC_DENU":"2026-04-16","CONCESION":"SANTA MARIA AUXILIADORA","TIT_CONCES":"IVAN EMILIO VIVAS GONZALES","D_ESTADO":"Acumulación D.M. Titulada","CARTA":"19-G","ZONA":"17","SUSTANCIA":"M","DEPA":"ANCASH","PROVI":"SANTA","DISTRI":"NEPEÑA","HASDATUM":1400},"geometry":{"type":"Polygon","coordinates":[[[798000,8998000],[799000,8998000],[799000,8997000],[802000,8997000],[802000,8998000],[803000,8998000],[803000,8999000],[804000,8999000],[804000,8998000],[806000,8998000],[806000,8997000],[805000,8997000],[805000,8995000],[804000,8995000],[804000,8996000],[798000,8996000],[798000,8998000]]]}},{"type":"Feature","properties":{"CODIGOU":"610013726","FEC_DENU":"2026-12-07","CONCESION":"LASUERTE CMH","TIT_CONCES":"ANTONIO EFRAIN HUAMANI ANDIA","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"29-L","ZONA":"18","SUSTANCIA":"M","DEPA":"ICA","PROVI":"ICA","DISTRI":"YAUCA DEL ROSARIO","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[441000,8425000],[441000,8424000],[440000,8424000],[440000,8425000],[441000,8425000]]]}},{"type":"Feature","properties":{"CODIGOU":"040065526","FEC_DENU":"2026-12-07","CONCESION":"RUMIMOQO","TIT_CONCES":"BLAS GUZMAN HUANACO","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"28-P","ZONA":"18","SUSTANCIA":"N","DEPA":"APURIMAC","PROVI":"ANDAHUAYLAS","DISTRI":"ANDAHUAYLAS / TALAVERA","HASDATUM":200},"geometry":{"type":"Polygon","coordinates":[[[672000,8484000],[672000,8483000],[670000,8483000],[670000,8484000],[672000,8484000]]]}},{"type":"Feature","properties":{"CODIGOU":"600009226","FEC_DENU":"2026-12-07","CONCESION":"JHONTINO 100","TIT_CONCES":"ELIDES SOFONIAS ARRIETA GONZALES","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"20-L","ZONA":"18","SUSTANCIA":"N","DEPA":"HUANUCO","PROVI":"HUANUCO / PACHITEA","DISTRI":"SAN PABLO DE PILLAO / CHAGLLA","HASDATUM":100},"geometry":{"type":"Polygon","coordinates":[[[401000,8942000],[401000,8941000],[400000,8941000],[400000,8942000],[401000,8942000]]]}},{"type":"Feature","properties":{"CODIGOU":"040065326","FEC_DENU":"2026-12-07","CONCESION":"MONTE BRAVO I","TIT_CONCES":"WILBERT URIEL PEÑA MONTESINOS Y OTROS","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"28-R","ZONA":"18","SUSTANCIA":"M","DEPA":"APURIMAC","PROVI":"COTABAMBAS","DISTRI":"COYLLURQUI","HASDATUM":300},"geometry":{"type":"Polygon","coordinates":[[[777000,8472000],[777000,8471000],[776000,8471000],[776000,8470000],[775000,8470000],[775000,8472000],[777000,8472000]]]}},{"type":"Feature","properties":{"CODIGOU":"050144626","FEC_DENU":"2026-12-07","CONCESION":"SAN PEDRO DE ATICO VI","TIT_CONCES":"ATICO MEDALLA MILAGROSA MINING S.A.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"30-P","ZONA":"18","SUSTANCIA":"M","DEPA":"APURIMAC","PROVI":"AYMARAES","DISTRI":"COTARUSE","HASDATUM":1000},"geometry":{"type":"Polygon","coordinates":[[[712000,8394000],[712000,8391000],[711000,8391000],[711000,8390000],[710000,8390000],[710000,8392000],[709000,8392000],[709000,8393000],[708000,8393000],[708000,8394000],[712000,8394000]]]}},{"type":"Feature","properties":{"CODIGOU":"050144726","FEC_DENU":"2026-12-07","CONCESION":"SAN PEDRO DE ATICO V","TIT_CONCES":"ATICO MEDALLA MILAGROSA MINING S.A.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"30-P","ZONA":"18","SUSTANCIA":"M","DEPA":"APURIMAC","PROVI":"AYMARAES","DISTRI":"COTARUSE","HASDATUM":1000},"geometry":{"type":"Polygon","coordinates":[[[716000,8394000],[716000,8393000],[712000,8393000],[712000,8394000],[711000,8394000],[711000,8396000],[714000,8396000],[714000,8394000],[716000,8394000]]]}},{"type":"Feature","properties":{"CODIGOU":"050144826","FEC_DENU":"2026-12-07","CONCESION":"SAN PEDRO DE ATICO VII","TIT_CONCES":"ATICO MEDALLA MILAGROSA MINING S.A.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"30-P","ZONA":"18","SUSTANCIA":"M","DEPA":"APURIMAC","PROVI":"AYMARAES","DISTRI":"COTARUSE","HASDATUM":1000},"geometry":{"type":"Polygon","coordinates":[[[709000,8393000],[709000,8391000],[706000,8391000],[706000,8390000],[705000,8390000],[705000,8393000],[707000,8393000],[707000,8394000],[708000,8394000],[708000,8393000],[709000,8393000]]]}},{"type":"Feature","properties":{"CODIGOU":"050144926","FEC_DENU":"2026-12-07","CONCESION":"SAN PEDRO DE ATICO VIII","TIT_CONCES":"ATICO MEDALLA MILAGROSA MINING S.A.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"30-P","ZONA":"18","SUSTANCIA":"M","DEPA":"APURIMAC","PROVI":"AYMARAES","DISTRI":"COTARUSE","HASDATUM":1000},"geometry":{"type":"Polygon","coordinates":[[[705000,8393000],[705000,8390000],[703000,8390000],[703000,8391000],[704000,8391000],[704000,8392000],[702000,8392000],[702000,8391000],[700000,8391000],[700000,8393000],[705000,8393000]]]}},{"type":"Feature","properties":{"CODIGOU":"010668926","FEC_DENU":"2026-12-07","CONCESION":"GREMORA KISHUARA III","TIT_CONCES":"GREMORA S. A. C.","D_ESTADO":"D.M. en Trámite D.L. 708","CARTA":"28-P","ZONA":"18","SUSTANCIA":"M","DEPA":"APURIMAC","PROVI":"ANDAHUAYLAS","DISTRI":"KISHUARA / PACOBAMBA / HUANCARAMA","HASDATUM":600},"geometry":{"type":"Polygon","coordinates":[[[702000,8493000],[704000,8493000],[704000,8492000],[705000,8492000],[705000,8491000],[701000,8491000],[701000,8492000],[702000,8492000],[702000,8493000]]]}}];
+        
+        const map = L.map('map').setView([
+            (areaData.sw.lat + areaData.ne.lat) / 2,
+            (areaData.sw.lng + areaData.ne.lng) / 2
+        ], 10);
+        
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png').addTo(map);
+        
+        L.rectangle([
+            [areaData.sw.lat, areaData.sw.lng],
+            [areaData.ne.lat, areaData.ne.lng]
+        ], { color: '#ff44ff', weight: 3, opacity: 0.8, fillOpacity: 0.1 }).addTo(map);
+        
+        L.geoJSON({ type: 'FeatureCollection', features: desaparecidosFeatures }, {
+            style: { color: '#ff4444', weight: 2, opacity: 0.9, fillOpacity: 0.4 },
+            onEachFeature: (f, l) => l.bindPopup('<b>' + (f.properties.CONCESION || 'N/A') + '</b><br>🔴 Desapareció')
+        }).addTo(map);
+        
+        L.geoJSON({ type: 'FeatureCollection', features: aparecidosFeatures }, {
+            style: { color: '#4444ff', weight: 2, opacity: 0.9, fillOpacity: 0.4 },
+            onEachFeature: (f, l) => l.bindPopup('<b>' + (f.properties.CONCESION || 'N/A') + '</b><br>🔵 Apareció')
+        }).addTo(map);
+    </script>
+</body>
+</html>

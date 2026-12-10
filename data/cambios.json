@@ -1,686 +1,74 @@
 [
   {
-    "codigo": "030117226",
-    "nombre": "SOROCHUCO NORT",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "060028726",
-    "nombre": "EL UTCO",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "010661526",
-    "nombre": "LA ARENA 2026 VEINTE",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "030117026",
-    "nombre": "EL PURGATORIO",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "030117126",
-    "nombre": "SOL DEL INCA",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "010664226",
-    "nombre": "MI KORY",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "040064926",
-    "nombre": "COMPAÑIA MINERA CGM IV",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "040065026",
-    "nombre": "COMPAÑIA MINERA CGM III",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "010664026",
-    "nombre": "PROVEEDOR I",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "010661726",
-    "nombre": "EMMA 3",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "010664126",
-    "nombre": "ACAVILLE 26-2",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "010661626",
-    "nombre": "RAFAELA 1",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "010660326",
-    "nombre": "MINAS PATA",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "010661826",
-    "nombre": "ESTIQUE COPPER 1126",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "040064826",
-    "nombre": "ASTO HUARACA VII",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "080099526",
-    "nombre": "DIMITRI I",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "080099726",
-    "nombre": "MINERALES JHAYSOL",
-    "tipo": "aparece",
-    "fecha": "2026-11-30T04:01:36.542Z"
-  },
-  {
-    "codigo": "030117626",
-    "nombre": "CONSTRUCTORA CIEZA TEJADA EIRL",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "100010726",
-    "nombre": "QUIRUGOLD",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "630007226",
-    "nombre": "PAPO 12",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "010664626",
-    "nombre": "SARAICA I",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "010664426",
-    "nombre": "GRUPO HUACAN",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "070052526",
-    "nombre": "CUNGUITA II",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "590007526",
-    "nombre": "AURUM IMPERIAL",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "010664526",
-    "nombre": "QUYLLURPATA",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "070052826",
-    "nombre": "EL PAISITA",
-    "tipo": "aparece",
-    "fecha": "2026-12-01T12:25:35.217Z"
-  },
-  {
-    "codigo": "010664826",
-    "nombre": "EL SOL DE SIMBAL",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010300120A",
-    "nombre": "SAN FRANCISCO 1A",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010300120B",
-    "nombre": "SANTA MARIA 1A",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010665026",
-    "nombre": "LOBITOS Nº001",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010665126",
-    "nombre": "LOBITOS Nº002",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "030117726",
-    "nombre": "EL DIA DE MI SUERTE 8",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "030117826",
-    "nombre": "CONSORCIO MINERO MARZA & ASOCIADOS III",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "030117926",
-    "nombre": "ISLA MARZA & JJRM & MPC PERU",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "080099826",
-    "nombre": "PALMER 1AC",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010664926",
-    "nombre": "NICOLAS I",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "050143826",
-    "nombre": "MINA MELINA 2 2026",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010665226",
-    "nombre": "JUBILEE 2026",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010665326",
-    "nombre": "ARCILLA ANDINA 2",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "530024326",
-    "nombre": "MILAGROS",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010665526",
-    "nombre": "PUCACCASA 9",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "020026526",
-    "nombre": "CORPORACION XANCAL 02",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010665826",
-    "nombre": "MARIA INES 2026",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010665926",
-    "nombre": "LEPANTO 1571",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "010666026",
-    "nombre": "IJIME 5",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "050143926",
-    "nombre": "GUERREROS 26",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "710015026",
-    "nombre": "ARCE MINING",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "070052926",
-    "nombre": "BRET",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "080099926",
-    "nombre": "CAMI & LEA 02",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "080100026",
-    "nombre": "ROSITA AMOROSITA I",
-    "tipo": "aparece",
-    "fecha": "2026-12-02T18:40:14.097Z"
-  },
-  {
-    "codigo": "030118126",
-    "nombre": "MINERALES ANDINOS",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "060029326",
-    "nombre": "CARLOS MAGNO",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "060028926",
-    "nombre": "PROYECTO MARIA JOSE I",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "030052025P1",
-    "nombre": "N/A",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "050144226",
-    "nombre": "GEMMA ESPERALDA",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "600008726",
-    "nombre": "TERE DOS",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "020026726",
-    "nombre": "VICTORIA SELVA CENTRAL",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "610013426",
-    "nombre": "MAJU I",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "020026626",
-    "nombre": "TORO GRIS",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "550009426",
-    "nombre": "MOROQUITO I",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "610013526",
-    "nombre": "LA BENDICION I",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "070053126",
-    "nombre": "NADIA II",
-    "tipo": "aparece",
-    "fecha": "2026-12-03T22:22:15.406Z"
-  },
-  {
-    "codigo": "050037426",
-    "nombre": "GRAN PACHACUTEC I",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "030054826",
-    "nombre": "CHOLITA",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "010236526",
-    "nombre": "CALIZA Y SAL",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "010384425",
-    "nombre": "MINAS DE PALPA",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "010208826",
-    "nombre": "SANTA MARTA",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "050069526",
-    "nombre": "LOS VENCEDORES I",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "070007826",
-    "nombre": "PLAYA NOAH",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "080016625",
-    "nombre": "PERLAS DEL VALLE 2025",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "070016126",
-    "nombre": "MELANI",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "070039325",
-    "nombre": "FLACO I",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "080062726",
-    "nombre": "WAPATUR",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "070020726",
-    "nombre": "JUAN WILLI",
-    "tipo": "desaparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "560002926",
-    "nombre": "LOS 70 DIABLOS",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "030053125P1",
-    "nombre": "N/A",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "610013626",
-    "nombre": "AUQUI XLVI",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "010666726",
-    "nombre": "LOPEZ 001",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "010666826",
-    "nombre": "HERMES1",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "010666426",
-    "nombre": "APU- LLAMAYUQ",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "010666526",
-    "nombre": "CHUNTAY I",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "010666626",
-    "nombre": "LANTINTON 01",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "080100226",
-    "nombre": "JC GOLD III",
-    "tipo": "aparece",
-    "fecha": "2026-12-05T04:48:15.958Z"
-  },
-  {
-    "codigo": "050029926",
-    "nombre": "PODEROSA XX",
-    "tipo": "desaparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "010445626",
-    "nombre": "NAOMI 11",
-    "tipo": "desaparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "010131626",
-    "nombre": "DANNA  ISABELA",
-    "tipo": "desaparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "060029526",
-    "nombre": "EL RANCHO",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "060029626",
-    "nombre": "LA MONTAÑA",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "060029726",
-    "nombre": "EL REMANSO",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "060029826",
-    "nombre": "MI DORITA",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "060029426",
-    "nombre": "LA PRADERA",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "010667426",
-    "nombre": "CCALIDADPROYECTOS",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "010667026",
-    "nombre": "EVA 01",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "010667126",
-    "nombre": "EVA 02",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "020026826",
-    "nombre": "CANTERA CRISTO REDENTOR",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "010668026",
-    "nombre": "SISACHA I",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "070053226",
-    "nombre": "PLAYA NOAH",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "080100426",
-    "nombre": "RED MINERA JB",
-    "tipo": "aparece",
-    "fecha": "2026-12-06T04:21:56.672Z"
-  },
-  {
-    "codigo": "010668526",
-    "nombre": "LA COLORADA DEL NORTE",
-    "tipo": "aparece",
-    "fecha": "2026-12-08T08:43:08.032Z"
-  },
-  {
-    "codigo": "010668626",
-    "nombre": "LA NONA",
-    "tipo": "aparece",
-    "fecha": "2026-12-08T08:43:08.032Z"
-  },
-  {
-    "codigo": "010668426",
-    "nombre": "XTRACTO-PTO-3",
-    "tipo": "aparece",
-    "fecha": "2026-12-08T08:43:08.032Z"
-  },
-  {
-    "codigo": "010668726",
-    "nombre": "YOYITO",
-    "tipo": "aparece",
-    "fecha": "2026-12-08T08:43:08.032Z"
-  },
-  {
     "codigo": "040013425",
     "nombre": "VALERIA RC 30",
     "tipo": "desaparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "100010826",
     "nombre": "CORDILLERA NORTE 2026",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "520000226L",
     "nombre": "SANTA MARIA AUXILIADORA",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "610013726",
     "nombre": "LASUERTE CMH",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "040065526",
     "nombre": "RUMIMOQO",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "600009226",
     "nombre": "JHONTINO 100",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "040065326",
     "nombre": "MONTE BRAVO I",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "050144626",
     "nombre": "SAN PEDRO DE ATICO VI",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "050144726",
     "nombre": "SAN PEDRO DE ATICO V",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "050144826",
     "nombre": "SAN PEDRO DE ATICO VII",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "050144926",
     "nombre": "SAN PEDRO DE ATICO VIII",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   },
   {
     "codigo": "010668926",
     "nombre": "GREMORA KISHUARA III",
     "tipo": "aparece",
-    "fecha": "2026-12-09T08:03:16.949Z"
+    "fecha": "2026-12-10T11:28:05.485Z"
   }
 ]
