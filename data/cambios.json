@@ -70,5 +70,155 @@
     "nombre": "GREMORA KISHUARA III",
     "tipo": "aparece",
     "fecha": "2026-12-10T11:28:05.485Z"
+  },
+  {
+    "codigo": "010426825",
+    "nombre": "COBRECON 70",
+    "tipo": "desaparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "070008926",
+    "nombre": "MARIO I",
+    "tipo": "desaparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "710010725",
+    "nombre": "VILLA REAL DE PARIS 4",
+    "tipo": "desaparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "710012725",
+    "nombre": "LEO V",
+    "tipo": "desaparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "080046725",
+    "nombre": "TAURO 12",
+    "tipo": "desaparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "080034325",
+    "nombre": "PODEROSA I R&C",
+    "tipo": "desaparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "080044625",
+    "nombre": "DIADEMA G",
+    "tipo": "desaparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "010669626",
+    "nombre": "MUYU MUYU",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "030118626",
+    "nombre": "CAUMACO I",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "030118726",
+    "nombre": "CAUMACO II",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "030118826",
+    "nombre": "CAUMACO III",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "060029926",
+    "nombre": "EL RANCHERITO",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "060030126",
+    "nombre": "LA ROMANZA",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "060030326",
+    "nombre": "PROYECTO MARIA JOSE 4",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "060030526",
+    "nombre": "PROYECTO MARIA JOSE 2",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "060030026",
+    "nombre": "LA GRAN MONTAÑA",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "060030426",
+    "nombre": "PROYECTO MARIA JOSE 3",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "010669426",
+    "nombre": "KISWAR 1",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "010669326",
+    "nombre": "SANTIAGO II",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "010669726",
+    "nombre": "TIERRA MADRE",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "530003026P1",
+    "nombre": "Z> AREA EXTINGUIDA",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "010669526",
+    "nombre": "CIELITO HERMANOS I",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "540026726",
+    "nombre": "QORY MUNAYPATA",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "590007626",
+    "nombre": "ANTA 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "070053526",
+    "nombre": "KOKO Y ROSALIA",
+    "tipo": "aparece",
+    "fecha": "2026-12-11T12:23:06.679Z"
   }
 ]
