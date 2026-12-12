@@ -220,5 +220,155 @@
     "nombre": "KOKO Y ROSALIA",
     "tipo": "aparece",
     "fecha": "2026-12-11T12:23:06.679Z"
+  },
+  {
+    "codigo": "010243825",
+    "nombre": "LLACLLA II",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "050088726",
+    "nombre": "EARTH MINING GOLDEN 26",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "010487926",
+    "nombre": "MINERA ECOAURUM",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "710012225",
+    "nombre": "IMPERIO 3",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "080035925",
+    "nombre": "CERRO VERDE J VILLSAC",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "080046125",
+    "nombre": "LIBRA I",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "080043525",
+    "nombre": "ALEJANDRA CC",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "080039025",
+    "nombre": "AUREON 2",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "080035225",
+    "nombre": "ALLIN MINAS DE ORO UNO",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "080041625",
+    "nombre": "COORPORACION QORI WASI",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "070034926",
+    "nombre": "PLAYA ALEC",
+    "tipo": "desaparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "030119426",
+    "nombre": "CHACATO-02",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "030119026",
+    "nombre": "ALONSO I",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "010670226",
+    "nombre": "PROYECTO LOS ANDES",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "010670126",
+    "nombre": "SAN ANTONIO 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "010670526",
+    "nombre": "GREEN 16",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "050145926",
+    "nombre": "5 LUNARES DE ORO",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "040065626",
+    "nombre": "CANTERA ROSARIO",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "050146026",
+    "nombre": "VIRGEN DE LA CANDELARIA 777",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "050146126",
+    "nombre": "CERRO BUENO 973",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "050146226",
+    "nombre": "KILLA MINERA TV23",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "530024426",
+    "nombre": "CRISHUAR 1",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "610013826",
+    "nombre": "LOS TRES FRACASADOS",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "010670426",
+    "nombre": "EL GRAN PORVENIR 3",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "080101126",
+    "nombre": "QURI MAYU",
+    "tipo": "aparece",
+    "fecha": "2026-12-12T12:32:14.767Z"
   }
 ]
