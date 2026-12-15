@@ -370,5 +370,215 @@
     "nombre": "QURI MAYU",
     "tipo": "aparece",
     "fecha": "2026-12-12T12:32:14.767Z"
+  },
+  {
+    "codigo": "010148823",
+    "nombre": "CHUYA ALLPA SJ3",
+    "tipo": "desaparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010168923",
+    "nombre": "CHUYA ALLPA SJ4",
+    "tipo": "desaparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010169023",
+    "nombre": "CHUYA ALLPA SJ5",
+    "tipo": "desaparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010296822",
+    "nombre": "CHUYA ALLPA SJ2",
+    "tipo": "desaparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "110001724",
+    "nombre": "MINA ANTONIO NJER",
+    "tipo": "desaparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010673126",
+    "nombre": "CHINITA SENA",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010670626",
+    "nombre": "HAGGAI 28",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010673226",
+    "nombre": "SANTA CRUZ LEON XIV",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "050146326",
+    "nombre": "PROYECTO NORTH 0",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010673326",
+    "nombre": "CRISEUSE",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "040065726",
+    "nombre": "GRUPO HUILLCA I",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "050146426",
+    "nombre": "CONCESION HUANUHUANU 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "580013826",
+    "nombre": "LIAMCITO VI",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "530001722A",
+    "nombre": "MATECAL UNO A",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671326",
+    "nombre": "PANATAHUA9",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010672226",
+    "nombre": "PANINI2",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671126",
+    "nombre": "PANATAHUA6",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010672926",
+    "nombre": "LA JOYA CINCO",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671226",
+    "nombre": "PANATAHUA8",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010670926",
+    "nombre": "PANATAHUA4",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010672026",
+    "nombre": "PANATAHUA16",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671426",
+    "nombre": "PANATAHUA10",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010672526",
+    "nombre": "PANATAHUA7",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010672326",
+    "nombre": "PANINI3",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010672626",
+    "nombre": "RUJALE 2",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671026",
+    "nombre": "PANATAHUA5",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010672126",
+    "nombre": "PANINI1",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010672426",
+    "nombre": "PANINI4",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010670726",
+    "nombre": "PANATAHUA2",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010670826",
+    "nombre": "PANATAHUA3",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671526",
+    "nombre": "PANATAHUA11",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671626",
+    "nombre": "PANATAHUA12",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671726",
+    "nombre": "PANATAHUA13",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671826",
+    "nombre": "PANATAHUA14",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010671926",
+    "nombre": "PANATAHUA15",
+    "tipo": "aparece",
+    "fecha": "2026-12-15T17:07:05.321Z"
   }
 ]
