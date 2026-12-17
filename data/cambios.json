@@ -580,5 +580,95 @@
     "nombre": "PANATAHUA15",
     "tipo": "aparece",
     "fecha": "2026-12-15T17:07:05.321Z"
+  },
+  {
+    "codigo": "010674826",
+    "nombre": "GALLO 12",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "010673826",
+    "nombre": "SUMMIT",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "010674526",
+    "nombre": "LA JOYA CUATRO",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "050146726",
+    "nombre": "FUNDO FORTALEZA II",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "580013926",
+    "nombre": "LUKY STRIKE 7X",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "010674226",
+    "nombre": "GABRIEL 1",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "010673926",
+    "nombre": "GERONIMO DORADO 26",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "010674326",
+    "nombre": "GABRIEL 2",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "010674426",
+    "nombre": "EL  MICHIFU",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "010674626",
+    "nombre": "GRUPO CATTALEYA",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "010674726",
+    "nombre": "SÁNTORIN 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "020026926",
+    "nombre": "MINA SAN VALENTIN WD1",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "050146626",
+    "nombre": "FUNDO FORTALEZA I",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "050147026",
+    "nombre": "GREYS ALICIA I",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "050146826",
+    "nombre": "FUNDO FORTALEZA III",
+    "tipo": "aparece",
+    "fecha": "2026-12-17T03:36:08.180Z"
   }
 ]
