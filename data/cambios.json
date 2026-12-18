@@ -670,5 +670,83 @@
     "nombre": "FUNDO FORTALEZA III",
     "tipo": "aparece",
     "fecha": "2026-12-17T03:36:08.180Z"
+  },
+  {
+    "codigo": "030119726",
+    "nombre": "MINERA CERRO YUGO PAIJAN",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "060030626",
+    "nombre": "SANTA CRUZ DE ROSAPATA",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "010675226",
+    "nombre": "SUNSTONE I",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "510001526",
+    "nombre": "CANTERA EL CEREZO",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "060030726",
+    "nombre": "LOMA BONITA",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "010025325AF",
+    "nombre": "CANTERA ROCA II A",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "550006823A",
+    "nombre": "AUR IFERA QUIMBALETEX A",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "010675126",
+    "nombre": "QORIANTA I",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "010675526",
+    "nombre": "EL COFRE DOS",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "010675426",
+    "nombre": "EL COFRE UNO",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "010675326",
+    "nombre": "LUPES1",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "070015002A",
+    "nombre": "AZUL 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
+  },
+  {
+    "codigo": "070015002B",
+    "nombre": "RAYO 2002 A",
+    "tipo": "aparece",
+    "fecha": "2026-12-18T02:50:13.611Z"
   }
 ]
