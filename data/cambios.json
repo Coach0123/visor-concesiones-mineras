@@ -1,1 +1,422 @@
-[]
+[
+  {
+    "codigo": "530017926",
+    "nombre": "VIRGEN DE GUADALUPE",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "610004924",
+    "nombre": "VIRGEN DE COPACABANA 2022",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "610002324",
+    "nombre": "SAN ESTEBAN UNO",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "610004224",
+    "nombre": "GUADALUPITA I",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "610004324",
+    "nombre": "VIRGEN DE LOURDES",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "610004424",
+    "nombre": "KSGA I",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "530016126",
+    "nombre": "VALENTINA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "530016826",
+    "nombre": "IMPERIO 01",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "530018026",
+    "nombre": "DELITA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010677326",
+    "nombre": "ECOMINER CASMA",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "080101426",
+    "nombre": "PLAYBOY UNO",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "080101526",
+    "nombre": "PLAYBOY DOS",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030120726",
+    "nombre": "CENTELLA 7",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030120826",
+    "nombre": "LORO GUACAMAYO 8",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010676726",
+    "nombre": "LAS CANTERAS DE RVC",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "110018926",
+    "nombre": "PORTAL & VERAMENDI V",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010676626",
+    "nombre": "NORTE_577",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010676526",
+    "nombre": "MINERA-RNP13",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030120326",
+    "nombre": "LA FAVELA DEL OSO 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010676026",
+    "nombre": "NAVEZ",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030120226",
+    "nombre": "CARBONES ZEGARRA",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "060030826",
+    "nombre": "EL MAGNATE 03",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030120526",
+    "nombre": "TORITO CHUCARO",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030120626",
+    "nombre": "CANTERA PEDRO UNO",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "080101626",
+    "nombre": "PLAYBOY TRES",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "630007526",
+    "nombre": "NIBIRU II",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "700005526",
+    "nombre": "FUNDO MAMBRE 1",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010677526",
+    "nombre": "LOMAS VI",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "540026926",
+    "nombre": "NUEVA ESPERANZA 2027",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010677626",
+    "nombre": "JORGE RICARDO I",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010677726",
+    "nombre": "JORGE RICARDO II",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010677826",
+    "nombre": "JORGE RICARDO III",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010677926",
+    "nombre": "JORGE RICARDO IV",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010678026",
+    "nombre": "JORGE RICARDO V",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010678126",
+    "nombre": "JORGE RICARDO VI",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "040066326",
+    "nombre": "CAMPO RICO II",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010678626",
+    "nombre": "LA PEÑA DE ORONCCOY",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010678826",
+    "nombre": "PRIMITIVA II 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010678926",
+    "nombre": "ESMERALDA COPPER",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "540027026",
+    "nombre": "CUMBRES DEL SUR",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030120926",
+    "nombre": "MINERA IMPERIAL SD I",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030121126",
+    "nombre": "MINERA QUEBRADA DEL SOL II",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030121226",
+    "nombre": "MINERA QUEBRADA DEL SOL I",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "050147626",
+    "nombre": "SARA SARA 1",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "550006324P1",
+    "nombre": "Z> AREA EXTINGUIDA",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030121026",
+    "nombre": "MINERA INTIKA I",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030121326",
+    "nombre": "MINERA ALPHA ANDES II",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "040066426",
+    "nombre": "BOVEDA DORADA 3",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010676126",
+    "nombre": "DONATO 2",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010678426",
+    "nombre": "DORADA MINING",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010678526",
+    "nombre": "MINERA AFA 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010679226",
+    "nombre": "PAMPACHIRI GOLDER 1",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010679026",
+    "nombre": "ESPERANZA DEL SUR I",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010679326",
+    "nombre": "ROCA 1",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010679126",
+    "nombre": "PAMPACHIRI GOLDER 2",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "040066226",
+    "nombre": "ANDINA ALTAS I",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "050147226",
+    "nombre": "VALLE DORADO 817",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "530024526",
+    "nombre": "SILEX 900",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "600009826",
+    "nombre": "ORCAROMUNGUIA2",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010677026",
+    "nombre": "EL EDEN 2",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010676926",
+    "nombre": "EL EDEN 1",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010677126",
+    "nombre": "CEDITE EIMIR 030261",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010000526L",
+    "nombre": "MINA JUSTA 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "060030926",
+    "nombre": "GREMORA ARUM",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "060031026",
+    "nombre": "GREMORA KISHUARA IV",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010676326",
+    "nombre": "DONSILVI06",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "010676426",
+    "nombre": "MINERA-PODEROSA",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "050147526",
+    "nombre": "SHALOM",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "17000917X01AA",
+    "nombre": "MILAGRITOS I-A",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "070053926",
+    "nombre": "NICO UNO",
+    "tipo": "aparece",
+    "fecha": "2026-12-23T03:43:55.266Z"
+  }
+]
