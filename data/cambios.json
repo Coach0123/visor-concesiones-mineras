@@ -418,5 +418,173 @@
     "nombre": "NICO UNO",
     "tipo": "aparece",
     "fecha": "2026-12-23T03:43:55.266Z"
+  },
+  {
+    "codigo": "030000826",
+    "nombre": "MARICIELO VII DE TAUCA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "060000726",
+    "nombre": "LUNA 2026 V",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "030083625",
+    "nombre": "MINERA LA CARBONERA 1",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "030073326",
+    "nombre": "PERLA NEGRA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "030052526",
+    "nombre": "VG YHAWEH",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "060018826",
+    "nombre": "MINA POZO BRAVO IV",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "590004225",
+    "nombre": "LEONOR JY",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "050087625",
+    "nombre": "GRUPO JOY 3",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010336126",
+    "nombre": "PROYECTO 2026 JP",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "040037226",
+    "nombre": "ASTO HUARACA II",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "050102026",
+    "nombre": "GLOBAL MINES",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010476526",
+    "nombre": "ANDEAN GOLD 3 R PERU",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010445426",
+    "nombre": "NAFRA 2026",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010445326",
+    "nombre": "LABEX 04",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010310526",
+    "nombre": "MOLTEN GOLD",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010321226",
+    "nombre": "APU FABRANGA",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "080002626",
+    "nombre": "LUCIANA UNO",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "080036025",
+    "nombre": "ICHUBAMBA JM VILLSAC",
+    "tipo": "desaparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "060031226",
+    "nombre": "CORDILLERA XIV",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "080101826",
+    "nombre": "ILLARI QORI",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010679526",
+    "nombre": "CERRO MORADO",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "030121426",
+    "nombre": "MIRELLA BELEN",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "060031126",
+    "nombre": "CORDILLERA XIII",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010679626",
+    "nombre": "TRIANGULO DORADO",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "080101726",
+    "nombre": "CONSORCIO ESTRELLA DORADA",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010679426",
+    "nombre": "GOLDEN CHALICE",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "550009526",
+    "nombre": "PARISA 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
+  },
+  {
+    "codigo": "010679726",
+    "nombre": "MINA GABY 2026",
+    "tipo": "aparece",
+    "fecha": "2026-12-24T03:46:27.168Z"
   }
 ]
